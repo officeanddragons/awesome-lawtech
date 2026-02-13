@@ -22,6 +22,7 @@ Please read our [contribution guidelines](CONTRIBUTING.md) to find out how you c
   - [Document automation and templates](#Document-automation-and-templates)
   - [Analysis and extraction](#Analysis-and-extraction)
   - [Data sets and models](#Data-sets-and-models)
+  - [Immigration](#Immigration)
 
 - [Learn](#learn)
 
@@ -46,6 +47,10 @@ Please read our [contribution guidelines](CONTRIBUTING.md) to find out how you c
 
 - :star: [LexPredict Legal Dictionaries](https://github.com/LexPredict/lexpredict-legal-dictionary) - Legal dictionaries for NLP.
 - :star: [LexPredict ContraxSuite Document Samples](https://github.com/LexPredict/lexpredict-legal-dictionary) - Sample legal agreements in plaintext format.
+
+### Immigration
+
+- [VisaCanvas](https://visacanvas.com) - AI-powered EB1A and NIW visa eligibility assessment tool that evaluates candidates against USCIS extraordinary ability criteria.
 
 ## Learn
 
