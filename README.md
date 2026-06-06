@@ -46,6 +46,7 @@ Please read our [contribution guidelines](CONTRIBUTING.md) to find out how you c
 
 - :star: [LexPredict Legal Dictionaries](https://github.com/LexPredict/lexpredict-legal-dictionary) - Legal dictionaries for NLP.
 - :star: [LexPredict ContraxSuite Document Samples](https://github.com/LexPredict/lexpredict-legal-dictionary) - Sample legal agreements in plaintext format.
+- :star: [Clarvia](https://github.com/clarvia-org/clarvia-graph) - Free, open-source bereavement compliance checklist for European families. Source-backed legal deadlines, multilingual, structured as a knowledge graph.
 
 ## Learn
 
