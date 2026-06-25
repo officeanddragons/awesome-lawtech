@@ -35,6 +35,7 @@ Please read our [contribution guidelines](CONTRIBUTING.md) to find out how you c
 
 - :star: [Docassemble](https://docassemble.org) - A free, open-source expert system for guided interviews and document assembly, based on Python, YAML, and Markdown.
 - :star: [Legal Markdown](https://github.com/compleatang/legal-markdown) - Templates based on YAML and Markdown.
+- :star: [deslop](https://github.com/fayerman-source/deslop) - AI agent skill that rewrites legalese into plain English while preserving legal terms of art.
 
 ### Analysis and extraction
 
