@@ -22,6 +22,7 @@ Please read our [contribution guidelines](CONTRIBUTING.md) to find out how you c
   - [Document automation and templates](#Document-automation-and-templates)
   - [Analysis and extraction](#Analysis-and-extraction)
   - [Data sets and models](#Data-sets-and-models)
+  - [AI-Powered Legal Platforms](#ai-powered-legal-platforms)
 
 - [Learn](#learn)
 
@@ -46,6 +47,10 @@ Please read our [contribution guidelines](CONTRIBUTING.md) to find out how you c
 
 - :star: [LexPredict Legal Dictionaries](https://github.com/LexPredict/lexpredict-legal-dictionary) - Legal dictionaries for NLP.
 - :star: [LexPredict ContraxSuite Document Samples](https://github.com/LexPredict/lexpredict-legal-dictionary) - Sample legal agreements in plaintext format.
+
+### AI-Powered Legal Platforms
+
+- [LexCivis](https://lexcivis.gracestack.se) - 🇸🇪 Swedish AI patent and IP law platform with 57,000+ searchable legal documents across Swedish/EU patent registries, legislation, and case law.
 
 ## Learn
 
