@@ -34,6 +34,7 @@ Please read our [contribution guidelines](CONTRIBUTING.md) to find out how you c
 ### Document automation and templates
 
 - :star: [Docassemble](https://docassemble.org) - A free, open-source expert system for guided interviews and document assembly, based on Python, YAML, and Markdown.
+- :star: [Elder Fraud Toolkit](https://github.com/stepuplaw/elder-fraud-toolkit) - Credit freeze letter generator covering all three US bureaus, including the power of attorney and guardianship route. Runs entirely in the browser with no network calls; MIT, embeddable with one script tag.
 - :star: [Legal Markdown](https://github.com/compleatang/legal-markdown) - Templates based on YAML and Markdown.
 
 ### Analysis and extraction
